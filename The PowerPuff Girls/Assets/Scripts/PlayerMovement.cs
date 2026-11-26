@@ -30,10 +30,16 @@ public class PlayerMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
 
-        if (characterType == CharacterType.Bob && animator != null)
+        if (animator != null)
         {
+            animator.SetFloat("Speed", 0f);
+            animator.SetBool("IsGrounded", false);
             animator.SetBool("IsCrouching", false);
             animator.SetBool("IsCrawling", false);
+        }
+
+        if (characterType == CharacterType.Bob)
+        {
             StartCoroutine(PiscarAutomaticamente());
         }
     }
@@ -48,10 +54,7 @@ public class PlayerMovement : MonoBehaviour
         if (Input.GetKey(rightKey))
             horizontal = 1f;
 
-        bool agachando = characterType == CharacterType.Bob
-                         && Input.GetKey(crouchKey)
-                         && isGrounded;
-
+        bool agachando = Input.GetKey(crouchKey) && isGrounded;
         bool rastejando = agachando && Mathf.Abs(horizontal) > 0.1f;
 
         float velocidadeAtual = agachando ? crawlSpeed : moveSpeed;
@@ -61,32 +64,33 @@ public class PlayerMovement : MonoBehaviour
             rb.velocity.y
         );
 
-        if (characterType == CharacterType.Bob)
+        if (horizontal < 0)
         {
-            if (horizontal < 0)
-            {
-                transform.localScale = new Vector3(
-                    -Mathf.Abs(transform.localScale.x),
-                    transform.localScale.y,
-                    transform.localScale.z
-                );
-            }
-            else if (horizontal > 0)
-            {
-                transform.localScale = new Vector3(
-                    Mathf.Abs(transform.localScale.x),
-                    transform.localScale.y,
-                    transform.localScale.z
-                );
-            }
+            transform.localScale = new Vector3(
+                -Mathf.Abs(transform.localScale.x),
+                transform.localScale.y,
+                transform.localScale.z
+            );
+        }
+        else if (horizontal > 0)
+        {
+            transform.localScale = new Vector3(
+                Mathf.Abs(transform.localScale.x),
+                transform.localScale.y,
+                transform.localScale.z
+            );
         }
 
-        if (animator != null && characterType == CharacterType.Bob)
+        if (animator != null)
         {
+            animator.SetFloat(
+                "Speed",
+                agachando ? 0f : Mathf.Abs(horizontal)
+            );
+
+            animator.SetBool("IsGrounded", isGrounded);
             animator.SetBool("IsCrouching", agachando);
             animator.SetBool("IsCrawling", rastejando);
-            animator.SetFloat("Speed", agachando ? 0f : Mathf.Abs(horizontal));
-            animator.SetBool("IsGrounded", isGrounded);
         }
 
         if (!agachando && Input.GetKeyDown(jumpKey) && isGrounded)
@@ -98,7 +102,7 @@ public class PlayerMovement : MonoBehaviour
 
             isGrounded = false;
 
-            if (animator != null && characterType == CharacterType.Bob)
+            if (animator != null)
             {
                 animator.SetBool("IsGrounded", false);
             }
@@ -116,7 +120,7 @@ public class PlayerMovement : MonoBehaviour
             if (animator != null &&
                 Mathf.Abs(horizontal) < 0.1f &&
                 animator.GetCurrentAnimatorStateInfo(0)
-                    .IsName("bobanimation_idle"))
+                    .IsName("bob_idle"))
             {
                 animator.SetTrigger("Blink");
             }
@@ -129,8 +133,20 @@ public class PlayerMovement : MonoBehaviour
         {
             isGrounded = true;
 
-            if (animator != null &&
-                characterType == CharacterType.Bob)
+            if (animator != null)
+            {
+                animator.SetBool("IsGrounded", true);
+            }
+        }
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            isGrounded = true;
+
+            if (animator != null)
             {
                 animator.SetBool("IsGrounded", true);
             }
@@ -143,8 +159,7 @@ public class PlayerMovement : MonoBehaviour
         {
             isGrounded = false;
 
-            if (animator != null &&
-                characterType == CharacterType.Bob)
+            if (animator != null)
             {
                 animator.SetBool("IsGrounded", false);
             }

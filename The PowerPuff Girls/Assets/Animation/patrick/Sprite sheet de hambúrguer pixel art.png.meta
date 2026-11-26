@@ -1,0 +1,384 @@
+fileFormatVersion: 2
+guid: 28a53d08b9846ce47b735ad650ec4480
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Sprite sheet de hamb\xFArguer pixel art_8"
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 624
+        width: 239
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0818a590899ab2a47b41a1da706580fa
+      internalID: 1036030660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite sheet de hamb\xFArguer pixel art_14"
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 630
+        width: 291
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dddec47b615aeb4399b1a0361caf4c2
+      internalID: 1216171558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite sheet de hamb\xFArguer pixel art_31"
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 614
+        width: 81
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dea4c34a31269d47a4e0ad9b9f3dc05
+      internalID: -874917798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite sheet de hamb\xFArguer pixel art_65"
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 130
+        width: 179
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5e306cc81648d241a07ba375aded5b8
+      internalID: 2093851031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite sheet de hamb\xFArguer pixel art_67"
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 128
+        width: 229
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b9eeb31c45a3f84da349a9090aecaa2
+      internalID: 540889372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite sheet de hamb\xFArguer pixel art_69"
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 138
+        width: 278
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64e83ea9ac7b72428685537ca9edead
+      internalID: -178048212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite sheet de hamb\xFArguer pixel art_0"
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 621
+        width: 203
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1a0f420b0860fd4a8420ad6f5bd4aad
+      internalID: -360274782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite sheet de hamb\xFArguer pixel art_1"
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 121
+        width: 105
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43560f463aeff1a4f974e7dbc4231e94
+      internalID: 2141116728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      "Sprite sheet de hamb\xFArguer pixel art_0": -360274782
+      "Sprite sheet de hamb\xFArguer pixel art_1": 2141116728
+      "Sprite sheet de hamb\xFArguer pixel art_10": 619915204
+      "Sprite sheet de hamb\xFArguer pixel art_100": 630129929
+      "Sprite sheet de hamb\xFArguer pixel art_101": 1513178855
+      "Sprite sheet de hamb\xFArguer pixel art_102": 316297676
+      "Sprite sheet de hamb\xFArguer pixel art_103": 1845871146
+      "Sprite sheet de hamb\xFArguer pixel art_104": -1754665782
+      "Sprite sheet de hamb\xFArguer pixel art_11": -755616316
+      "Sprite sheet de hamb\xFArguer pixel art_12": 1603914604
+      "Sprite sheet de hamb\xFArguer pixel art_13": -366820771
+      "Sprite sheet de hamb\xFArguer pixel art_14": 1216171558
+      "Sprite sheet de hamb\xFArguer pixel art_15": -1076520589
+      "Sprite sheet de hamb\xFArguer pixel art_16": 1254021200
+      "Sprite sheet de hamb\xFArguer pixel art_17": 2104569639
+      "Sprite sheet de hamb\xFArguer pixel art_18": -497737943
+      "Sprite sheet de hamb\xFArguer pixel art_19": -1941205078
+      "Sprite sheet de hamb\xFArguer pixel art_2": 28747839
+      "Sprite sheet de hamb\xFArguer pixel art_20": -811082827
+      "Sprite sheet de hamb\xFArguer pixel art_21": -217120582
+      "Sprite sheet de hamb\xFArguer pixel art_22": 187231854
+      "Sprite sheet de hamb\xFArguer pixel art_23": 1396708282
+      "Sprite sheet de hamb\xFArguer pixel art_24": 29838176
+      "Sprite sheet de hamb\xFArguer pixel art_25": -1047259293
+      "Sprite sheet de hamb\xFArguer pixel art_26": -616410545
+      "Sprite sheet de hamb\xFArguer pixel art_27": -1593201802
+      "Sprite sheet de hamb\xFArguer pixel art_28": 1538210834
+      "Sprite sheet de hamb\xFArguer pixel art_29": 1461723612
+      "Sprite sheet de hamb\xFArguer pixel art_3": 813056007
+      "Sprite sheet de hamb\xFArguer pixel art_30": -126544276
+      "Sprite sheet de hamb\xFArguer pixel art_31": -874917798
+      "Sprite sheet de hamb\xFArguer pixel art_32": -1654039523
+      "Sprite sheet de hamb\xFArguer pixel art_33": 1297432369
+      "Sprite sheet de hamb\xFArguer pixel art_34": 653957624
+      "Sprite sheet de hamb\xFArguer pixel art_35": 830287854
+      "Sprite sheet de hamb\xFArguer pixel art_36": 161993597
+      "Sprite sheet de hamb\xFArguer pixel art_37": -36046562
+      "Sprite sheet de hamb\xFArguer pixel art_38": -572636533
+      "Sprite sheet de hamb\xFArguer pixel art_39": -915711760
+      "Sprite sheet de hamb\xFArguer pixel art_4": -487706180
+      "Sprite sheet de hamb\xFArguer pixel art_40": -1712652514
+      "Sprite sheet de hamb\xFArguer pixel art_41": -1952992089
+      "Sprite sheet de hamb\xFArguer pixel art_42": 2033993986
+      "Sprite sheet de hamb\xFArguer pixel art_43": 1593727361
+      "Sprite sheet de hamb\xFArguer pixel art_44": -1340282191
+      "Sprite sheet de hamb\xFArguer pixel art_45": 786498630
+      "Sprite sheet de hamb\xFArguer pixel art_46": 81630181
+      "Sprite sheet de hamb\xFArguer pixel art_47": 1850934648
+      "Sprite sheet de hamb\xFArguer pixel art_48": -819751754
+      "Sprite sheet de hamb\xFArguer pixel art_49": 1749804329
+      "Sprite sheet de hamb\xFArguer pixel art_5": 15389444
+      "Sprite sheet de hamb\xFArguer pixel art_50": -1821795028
+      "Sprite sheet de hamb\xFArguer pixel art_51": -216519021
+      "Sprite sheet de hamb\xFArguer pixel art_52": 977870429
+      "Sprite sheet de hamb\xFArguer pixel art_53": 1246732647
+      "Sprite sheet de hamb\xFArguer pixel art_54": 2050453105
+      "Sprite sheet de hamb\xFArguer pixel art_55": 1903215095
+      "Sprite sheet de hamb\xFArguer pixel art_56": -2135160521
+      "Sprite sheet de hamb\xFArguer pixel art_57": -2077385400
+      "Sprite sheet de hamb\xFArguer pixel art_58": -897108463
+      "Sprite sheet de hamb\xFArguer pixel art_59": 1769167555
+      "Sprite sheet de hamb\xFArguer pixel art_6": -317900145
+      "Sprite sheet de hamb\xFArguer pixel art_60": -1168965334
+      "Sprite sheet de hamb\xFArguer pixel art_61": 399704696
+      "Sprite sheet de hamb\xFArguer pixel art_62": 950583555
+      "Sprite sheet de hamb\xFArguer pixel art_63": -830706188
+      "Sprite sheet de hamb\xFArguer pixel art_64": -387470133
+      "Sprite sheet de hamb\xFArguer pixel art_65": 2093851031
+      "Sprite sheet de hamb\xFArguer pixel art_66": -322589936
+      "Sprite sheet de hamb\xFArguer pixel art_67": 540889372
+      "Sprite sheet de hamb\xFArguer pixel art_68": -1854754457
+      "Sprite sheet de hamb\xFArguer pixel art_69": -178048212
+      "Sprite sheet de hamb\xFArguer pixel art_7": -655706902
+      "Sprite sheet de hamb\xFArguer pixel art_70": -978545359
+      "Sprite sheet de hamb\xFArguer pixel art_71": -1442543978
+      "Sprite sheet de hamb\xFArguer pixel art_72": 1884138903
+      "Sprite sheet de hamb\xFArguer pixel art_73": 1245232730
+      "Sprite sheet de hamb\xFArguer pixel art_74": -1829461031
+      "Sprite sheet de hamb\xFArguer pixel art_75": 1638868022
+      "Sprite sheet de hamb\xFArguer pixel art_76": -1776393708
+      "Sprite sheet de hamb\xFArguer pixel art_77": 2013300344
+      "Sprite sheet de hamb\xFArguer pixel art_78": -439551755
+      "Sprite sheet de hamb\xFArguer pixel art_79": -1595244242
+      "Sprite sheet de hamb\xFArguer pixel art_8": 1036030660
+      "Sprite sheet de hamb\xFArguer pixel art_80": 457404214
+      "Sprite sheet de hamb\xFArguer pixel art_81": 1255335173
+      "Sprite sheet de hamb\xFArguer pixel art_82": 118779677
+      "Sprite sheet de hamb\xFArguer pixel art_83": -38762654
+      "Sprite sheet de hamb\xFArguer pixel art_84": -1671338725
+      "Sprite sheet de hamb\xFArguer pixel art_85": -206131514
+      "Sprite sheet de hamb\xFArguer pixel art_86": 1521539341
+      "Sprite sheet de hamb\xFArguer pixel art_87": -1272205030
+      "Sprite sheet de hamb\xFArguer pixel art_88": -980814400
+      "Sprite sheet de hamb\xFArguer pixel art_89": -1565202108
+      "Sprite sheet de hamb\xFArguer pixel art_9": -1684832528
+      "Sprite sheet de hamb\xFArguer pixel art_90": -477500043
+      "Sprite sheet de hamb\xFArguer pixel art_91": -1633667146
+      "Sprite sheet de hamb\xFArguer pixel art_92": -998787822
+      "Sprite sheet de hamb\xFArguer pixel art_93": -974040275
+      "Sprite sheet de hamb\xFArguer pixel art_94": -1315242161
+      "Sprite sheet de hamb\xFArguer pixel art_95": -1511213117
+      "Sprite sheet de hamb\xFArguer pixel art_96": -1569124379
+      "Sprite sheet de hamb\xFArguer pixel art_97": -1215800649
+      "Sprite sheet de hamb\xFArguer pixel art_98": 1381277978
+      "Sprite sheet de hamb\xFArguer pixel art_99": -1988128843
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 4547d9a05e658bd4d9c726da652bff9c
+guid: a9387fcdaeb3f8f428d7d7b6ae89c2e1
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -93,12 +93,12 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: patrick_pushing_0
+      name: patrick_crouching_0
       rect:
         serializedVersion: 2
-        x: 132
-        y: 1103
-        width: 39
+        x: 141
+        y: 442
+        width: 27
         height: 44
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -107,20 +107,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 807a25f62790a1046960be27909de79e
-      internalID: -945684739
+      spriteID: 3e170c45a4b6f27489104037cbf701f3
+      internalID: -483416575
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: patrick_pushing_1
+      name: patrick_crouching_1
       rect:
         serializedVersion: 2
-        x: 179
-        y: 1102
-        width: 30
-        height: 45
+        x: 173
+        y: 442
+        width: 35
+        height: 37
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,20 +128,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d7b1df69ff8fe114fa909844e8d729c0
-      internalID: 1335369283
+      spriteID: d788bc25cb4da1846a5c05114f9db815
+      internalID: -1604771025
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: patrick_pushing_2
+      name: patrick_crouching_2
       rect:
         serializedVersion: 2
-        x: 214
-        y: 1102
-        width: 30
-        height: 44
+        x: 213
+        y: 442
+        width: 37
+        height: 34
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -149,20 +149,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4fdcdaf188466a143b669e2cdf2ee53f
-      internalID: 646460030
+      spriteID: 3e59da1c3e6fa5043892311f889d3b95
+      internalID: 1646456099
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: patrick_pushing_3
+      name: patrick_crouching_3
       rect:
         serializedVersion: 2
-        x: 252
-        y: 1102
-        width: 34
-        height: 44
+        x: 255
+        y: 442
+        width: 37
+        height: 34
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -170,20 +170,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8414581b9dba4294a93de1354fd7d76c
-      internalID: 2141030927
+      spriteID: deb2c751680015b4a9956f652f447283
+      internalID: -1292042121
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: patrick_pushing_4
+      name: patrick_crouching_4
       rect:
         serializedVersion: 2
-        x: 292
-        y: 1102
-        width: 33
-        height: 47
+        x: 297
+        y: 442
+        width: 37
+        height: 34
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -191,8 +191,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a7e650a322b3b6c46b16ab53cc3c8e9c
-      internalID: -1225201438
+      spriteID: 5d914eaf17de385459d8671b44bd1225
+      internalID: 500669301
       vertices: []
       indices: 
       edges: []
@@ -208,11 +208,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      patrick_pushing_0: -945684739
-      patrick_pushing_1: 1335369283
-      patrick_pushing_2: 646460030
-      patrick_pushing_3: 2141030927
-      patrick_pushing_4: -1225201438
+      patrick_crouching_0: -483416575
+      patrick_crouching_1: -1604771025
+      patrick_crouching_2: 1646456099
+      patrick_crouching_3: -1292042121
+      patrick_crouching_4: 500669301
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

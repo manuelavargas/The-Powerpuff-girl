@@ -1,0 +1,314 @@
+fileFormatVersion: 2
+guid: ad777debb67a0b34eb82a2680ee97a8b
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 20
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Sprite de esp\xE1tula girat\xF3ria em pixel art_0"
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 581
+        width: 154
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dca80f99f46eeb8468f0fe83aa6371fa
+      internalID: -733091230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de esp\xE1tula girat\xF3ria em pixel art_6"
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 582
+        width: 113
+        height: 409
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db5dc2af701b47749bfe292826f8707b
+      internalID: 42451153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de esp\xE1tula girat\xF3ria em pixel art_10"
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 582
+        width: 53
+        height: 414
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d285f40c0e80604ab52691af28967e9
+      internalID: 947819845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de esp\xE1tula girat\xF3ria em pixel art_13"
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 579
+        width: 102
+        height: 411
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3100940b2ce292488c83d992499eeb5
+      internalID: 1930117995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de esp\xE1tula girat\xF3ria em pixel art_18"
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 75
+        width: 99
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 152f1bfe6342adc449a5e8ab8209108d
+      internalID: 1087992791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de esp\xE1tula girat\xF3ria em pixel art_19"
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 74
+        width: 87
+        height: 408
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4c0b91f911c1d447a295bd040ca1749
+      internalID: 2021678625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de esp\xE1tula girat\xF3ria em pixel art_20"
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 75
+        width: 132
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39f8648658dedc2409f6c81ee92b465e
+      internalID: 1145858316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de esp\xE1tula girat\xF3ria em pixel art_22"
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 75
+        width: 119
+        height: 403
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa998cc852f276440a4b0f4189a31e32
+      internalID: 269204391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_0": -733091230
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_1": -1767973821
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_10": 947819845
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_11": 1277526082
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_12": 925164327
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_13": 1930117995
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_14": 1768332327
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_15": 1723397250
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_16": 1800136072
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_17": 1783498028
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_18": 1087992791
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_19": 2021678625
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_2": -1460248961
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_20": 1145858316
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_21": -1873134740
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_22": 269204391
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_23": -1616099748
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_24": -1211899440
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_25": 160773667
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_26": 906693850
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_27": -946157418
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_28": -729981157
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_29": -1004913605
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_3": -881260273
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_30": -1619839767
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_31": 1740833956
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_32": 402907529
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_33": -1939270679
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_34": -173959938
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_4": -1934309342
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_5": 1098632929
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_6": 42451153
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_7": 1881032620
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_8": -1394881229
+      "Sprite de esp\xE1tula girat\xF3ria em pixel art_9": -1461187372
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
