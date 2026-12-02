@@ -9,13 +9,16 @@ public class PlayerMovement : MonoBehaviour
     public CharacterType characterType;
 
     public float moveSpeed = 5f;
-    public float jumpForce = 10f;
+    public float jumpForce = 50f;
     public float crawlSpeed = 2f;
 
     public KeyCode leftKey;
     public KeyCode rightKey;
     public KeyCode jumpKey;
     public KeyCode crouchKey;
+
+    public KeyCode ultimateKey = KeyCode.E;
+    public float attackDuration = 0.7f;
 
     public float tempoMinimo = 3f;
     public float tempoMaximo = 6f;
@@ -24,6 +27,15 @@ public class PlayerMovement : MonoBehaviour
     private Animator animator;
     private bool isGrounded;
     private float horizontal;
+
+    private bool isDead;
+    private bool isAttacking;
+    private float attackTimer;
+
+    public bool IsAttacking
+    {
+        get { return isAttacking; }
+    }
 
     void Start()
     {
@@ -46,6 +58,22 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        if (isDead)
+            return;
+
+        if (isAttacking)
+        {
+            attackTimer -= Time.deltaTime;
+
+            if (attackTimer <= 0)
+                isAttacking = false;
+        }
+
+        if (Input.GetKeyDown(ultimateKey) && !isAttacking)
+        {
+            Atacar();
+        }
+
         horizontal = 0f;
 
         if (Input.GetKey(leftKey))
@@ -103,10 +131,30 @@ public class PlayerMovement : MonoBehaviour
             isGrounded = false;
 
             if (animator != null)
-            {
                 animator.SetBool("IsGrounded", false);
-            }
         }
+    }
+
+    private void Atacar()
+    {
+        isAttacking = true;
+        attackTimer = attackDuration;
+
+        if (animator != null)
+            animator.SetTrigger("Ultimate");
+    }
+
+    public void Die()
+    {
+        if (isDead)
+            return;
+
+        isDead = true;
+        isAttacking = false;
+        rb.velocity = Vector2.zero;
+
+        if (animator != null)
+            animator.SetBool("Dead", true);
     }
 
     private IEnumerator PiscarAutomaticamente()
@@ -117,7 +165,9 @@ public class PlayerMovement : MonoBehaviour
                 Random.Range(tempoMinimo, tempoMaximo)
             );
 
-            if (animator != null &&
+            if (!isDead &&
+                !isAttacking &&
+                animator != null &&
                 Mathf.Abs(horizontal) < 0.1f &&
                 animator.GetCurrentAnimatorStateInfo(0)
                     .IsName("bob_idle"))
@@ -134,9 +184,7 @@ public class PlayerMovement : MonoBehaviour
             isGrounded = true;
 
             if (animator != null)
-            {
                 animator.SetBool("IsGrounded", true);
-            }
         }
     }
 
@@ -147,9 +195,7 @@ public class PlayerMovement : MonoBehaviour
             isGrounded = true;
 
             if (animator != null)
-            {
                 animator.SetBool("IsGrounded", true);
-            }
         }
     }
 
@@ -160,9 +206,7 @@ public class PlayerMovement : MonoBehaviour
             isGrounded = false;
 
             if (animator != null)
-            {
                 animator.SetBool("IsGrounded", false);
-            }
         }
     }
 }
