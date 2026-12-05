@@ -1,6 +1,7 @@
 
 using UnityEngine;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -11,31 +12,35 @@ public class GameManager : MonoBehaviour
         Instance = this;
     }
 
-    // UI
     public TextMeshProUGUI counterText;
     public TextMeshProUGUI timerText;
-    public GameObject panelVitoria;
 
-    // PORTAS
+    public GameObject panelVitoria;
+    public GameObject panelDerrota;
+
+    public string menuSceneName;
+    public string nextLevelName = "Level02";
+
     public GameObject bobDoorOpen;
     public GameObject bobDoorClosed;
     public GameObject patrickDoorOpen;
     public GameObject patrickDoorClosed;
 
-    // OBJETOS DA FASE
+    public GameObject bobDoorBlock;
+    public GameObject patrickDoorBlock;
+
     public int totalSpatulas = 3;
     public int totalBurgers = 3;
 
     private int spatulasCollected = 0;
     private int burgersCollected = 0;
 
-    // TEMPO
     public float timeRemaining = 60f;
     public bool timerEnabled = false;
 
     private bool gameFinished = false;
+    private bool doorsUnlocked = false;
 
-    // PORTAS
     private bool bobReachedDoor = false;
     private bool patrickReachedDoor = false;
 
@@ -43,14 +48,17 @@ public class GameManager : MonoBehaviour
     {
         UpdateCounter();
         UpdateTimer();
+
+        if (panelVitoria != null)
+            panelVitoria.SetActive(false);
+
+        if (panelDerrota != null)
+            panelDerrota.SetActive(false);
     }
 
     private void Update()
     {
-        if (gameFinished)
-            return;
-
-        if (!timerEnabled)
+        if (gameFinished || !timerEnabled)
             return;
 
         if (timeRemaining > 0)
@@ -77,8 +85,43 @@ public class GameManager : MonoBehaviour
 
     private void TimeUp()
     {
+        ShowDefeatPanel();
+    }
+
+    public void ShowDefeatPanel()
+    {
+        if (gameFinished)
+            return;
+
         gameFinished = true;
-        Debug.Log("TEMPO ESGOTADO!");
+        timerEnabled = false;
+
+        if (panelDerrota != null)
+            panelDerrota.SetActive(true);
+
+        Debug.Log("JOGO PERDIDO!");
+    }
+
+    public void RestartLevel()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
+    public void ReturnToMenu()
+    {
+        Time.timeScale = 1f;
+
+        if (!string.IsNullOrEmpty(menuSceneName))
+            SceneManager.LoadScene(menuSceneName);
+        else
+            Debug.LogError("Defina o nome da cena do menu no GameManager.");
+    }
+
+    public void NextLevel()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(nextLevelName);
     }
 
     public void CollectSpatula()
@@ -113,11 +156,16 @@ public class GameManager : MonoBehaviour
 
     private void CheckAllCollected()
     {
-        if (spatulasCollected >= totalSpatulas &&
-            burgersCollected >= totalBurgers)
-        {
-            Debug.Log("TODOS OS OBJETOS FORAM COLETADOS!");
-        }
+        if (!AllObjectsCollected() || doorsUnlocked)
+            return;
+
+        doorsUnlocked = true;
+
+        if (bobDoorBlock != null)
+            bobDoorBlock.SetActive(false);
+
+        if (patrickDoorBlock != null)
+            patrickDoorBlock.SetActive(false);
     }
 
     public bool AllObjectsCollected()
@@ -133,12 +181,10 @@ public class GameManager : MonoBehaviour
 
     public void BobReachedDoor()
     {
-        if (bobReachedDoor)
+        if (bobReachedDoor || !AllObjectsCollected())
             return;
 
         bobReachedDoor = true;
-
-        Debug.Log("BOB CHEGOU NA PORTA DELE!");
 
         if (bobDoorOpen != null)
             bobDoorOpen.SetActive(false);
@@ -151,12 +197,10 @@ public class GameManager : MonoBehaviour
 
     public void PatrickReachedDoor()
     {
-        if (patrickReachedDoor)
+        if (patrickReachedDoor || !AllObjectsCollected())
             return;
 
         patrickReachedDoor = true;
-
-        Debug.Log("PATRICK CHEGOU NA PORTA DELE!");
 
         if (patrickDoorOpen != null)
             patrickDoorOpen.SetActive(false);
@@ -175,13 +219,12 @@ public class GameManager : MonoBehaviour
         if (!bobReachedDoor || !patrickReachedDoor)
             return;
 
-        Debug.Log("================================");
-        Debug.Log("FASE 1 CONCLUÍDA!");
-        Debug.Log("================================");
-
         gameFinished = true;
+        timerEnabled = false;
 
         if (panelVitoria != null)
             panelVitoria.SetActive(true);
+
+        Debug.Log("FASE 1 CONCLUÍDA!");
     }
 }

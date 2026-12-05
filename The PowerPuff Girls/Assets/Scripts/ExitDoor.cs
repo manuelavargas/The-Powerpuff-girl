@@ -6,7 +6,6 @@ public class ExitDoor : MonoBehaviour
     public PlayerMovement.CharacterType characterAllowed;
 
     private bool alreadyTriggered = false;
-    private bool patrickStopped = false;
 
     private void OnTriggerStay2D(Collider2D other)
     {
@@ -27,29 +26,6 @@ public class ExitDoor : MonoBehaviour
         if (GameManager.Instance == null)
             return;
 
-        // Somente Patrick para ao encostar na porta rosa.
-        if (characterAllowed == PlayerMovement.CharacterType.Patrick
-            && !patrickStopped)
-        {
-            patrickStopped = true;
-
-            Rigidbody2D rb = player.GetComponent<Rigidbody2D>();
-
-            if (rb != null)
-            {
-                rb.velocity = Vector2.zero;
-                rb.constraints = RigidbodyConstraints2D.FreezeAll;
-            }
-
-            Animator animator = player.GetComponent<Animator>();
-
-            if (animator != null)
-            {
-                animator.speed = 0f;
-            }
-        }
-
-        // Aguarda todos os objetos serem coletados.
         if (!GameManager.Instance.AllObjectsCollected())
             return;
 
@@ -59,7 +35,7 @@ public class ExitDoor : MonoBehaviour
         {
             GameManager.Instance.BobReachedDoor();
         }
-        else
+        else if (characterAllowed == PlayerMovement.CharacterType.Patrick)
         {
             GameManager.Instance.PatrickReachedDoor();
         }
