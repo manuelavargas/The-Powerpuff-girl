@@ -46,6 +46,8 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
+        Time.timeScale = 1f;
+
         UpdateCounter();
         UpdateTimer();
 
@@ -88,6 +90,17 @@ public class GameManager : MonoBehaviour
         ShowDefeatPanel();
     }
 
+    public void FreezeOtherPlayer(PlayerMovement deadPlayer)
+    {
+        PlayerMovement[] players = FindObjectsOfType<PlayerMovement>();
+
+        foreach (PlayerMovement player in players)
+        {
+            if (player != deadPlayer)
+                player.LockControls();
+        }
+    }
+
     public void ShowDefeatPanel()
     {
         if (gameFinished)
@@ -95,6 +108,13 @@ public class GameManager : MonoBehaviour
 
         gameFinished = true;
         timerEnabled = false;
+
+        PlayerMovement[] players = FindObjectsOfType<PlayerMovement>();
+
+        foreach (PlayerMovement player in players)
+            player.LockControls();
+
+        Time.timeScale = 0f;
 
         if (panelDerrota != null)
             panelDerrota.SetActive(true);
@@ -219,8 +239,13 @@ public class GameManager : MonoBehaviour
         if (!bobReachedDoor || !patrickReachedDoor)
             return;
 
+        if (gameFinished)
+            return;
+
         gameFinished = true;
         timerEnabled = false;
+
+        Time.timeScale = 0f;
 
         if (panelVitoria != null)
             panelVitoria.SetActive(true);

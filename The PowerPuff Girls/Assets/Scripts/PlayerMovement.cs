@@ -29,6 +29,7 @@ public class PlayerMovement : MonoBehaviour
     private float horizontal;
 
     private bool isDead;
+    private bool controlsLocked;
     private bool isAttacking;
     private float attackTimer;
 
@@ -51,14 +52,12 @@ public class PlayerMovement : MonoBehaviour
         }
 
         if (characterType == CharacterType.Bob)
-        {
             StartCoroutine(PiscarAutomaticamente());
-        }
     }
 
     void Update()
     {
-        if (isDead)
+        if (isDead || controlsLocked)
             return;
 
         if (isAttacking)
@@ -70,9 +69,7 @@ public class PlayerMovement : MonoBehaviour
         }
 
         if (Input.GetKeyDown(ultimateKey) && !isAttacking)
-        {
             Atacar();
-        }
 
         horizontal = 0f;
 
@@ -144,6 +141,16 @@ public class PlayerMovement : MonoBehaviour
             animator.SetTrigger("Ultimate");
     }
 
+    public void LockControls()
+    {
+        controlsLocked = true;
+        horizontal = 0f;
+        isAttacking = false;
+
+        if (rb != null)
+            rb.velocity = Vector2.zero;
+    }
+
     public void Die()
     {
         if (isDead)
@@ -151,10 +158,49 @@ public class PlayerMovement : MonoBehaviour
 
         isDead = true;
         isAttacking = false;
-        rb.velocity = Vector2.zero;
+        horizontal = 0f;
+
+        if (rb != null)
+            rb.velocity = Vector2.zero;
+
+        if (GameManager.Instance != null)
+            GameManager.Instance.FreezeOtherPlayer(this);
 
         if (animator != null)
+        {
+            animator.speed = 1f;
             animator.SetBool("Dead", true);
+            StartCoroutine(AguardarAnimacaoMorte());
+        }
+        else if (GameManager.Instance != null)
+        {
+            GameManager.Instance.ShowDefeatPanel();
+        }
+    }
+
+    private IEnumerator AguardarAnimacaoMorte()
+    {
+        string estadoMorte = characterType == CharacterType.Bob
+            ? "bobanimation_dead"
+            : "patrickanimation_dead";
+
+        yield return null;
+
+        while (!animator.GetCurrentAnimatorStateInfo(0)
+            .IsName(estadoMorte))
+        {
+            yield return null;
+        }
+
+        while (animator.GetCurrentAnimatorStateInfo(0)
+            .IsName(estadoMorte) &&
+            animator.GetCurrentAnimatorStateInfo(0).normalizedTime < 1f)
+        {
+            yield return null;
+        }
+
+        if (GameManager.Instance != null)
+            GameManager.Instance.ShowDefeatPanel();
     }
 
     private IEnumerator PiscarAutomaticamente()
@@ -166,6 +212,7 @@ public class PlayerMovement : MonoBehaviour
             );
 
             if (!isDead &&
+                !controlsLocked &&
                 !isAttacking &&
                 animator != null &&
                 Mathf.Abs(horizontal) < 0.1f &&
