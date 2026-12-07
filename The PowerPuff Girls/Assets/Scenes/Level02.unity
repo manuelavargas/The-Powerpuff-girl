@@ -2498,7 +2498,7 @@ MonoBehaviour:
   patrickDoorBlock: {fileID: 1930418406}
   totalSpatulas: 4
   totalBurgers: 3
-  timeRemaining: 60
+  timeRemaining: 90
   timerEnabled: 1
 --- !u!4 &1022745100
 Transform:
@@ -2824,6 +2824,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   speed: 2
   distance: 2
+  usarLimitesPersonalizados: 0
+  limiteEsquerdo: 0
+  limiteDireito: 0
 --- !u!95 &1197396777
 Animator:
   serializedVersion: 5

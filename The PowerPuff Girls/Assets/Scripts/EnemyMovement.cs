@@ -3,29 +3,54 @@ using UnityEngine;
 
 public class EnemyMovement : MonoBehaviour
 {
+    [Header("Movimento")]
     public float speed = 2f;
     public float distance = 2f;
 
-    private Vector3 startPosition;
+    [Header("Limites Personalizados")]
+    public bool usarLimitesPersonalizados = false;
+    public float limiteEsquerdo;
+    public float limiteDireito;
+
+    private float startX;
     private bool movingRight = true;
     private SpriteRenderer spriteRenderer;
 
     void Start()
     {
-        startPosition = transform.position;
+        startX = transform.position.x;
         spriteRenderer = GetComponent<SpriteRenderer>();
-        
+
         if (spriteRenderer != null)
             spriteRenderer.flipX = false;
     }
 
     void Update()
     {
+        float minimo = usarLimitesPersonalizados
+            ? limiteEsquerdo
+            : startX - distance;
+
+        float maximo = usarLimitesPersonalizados
+            ? limiteDireito
+            : startX + distance;
+
+        if (limiteDireito <= limiteEsquerdo && usarLimitesPersonalizados)
+            return;
+
+        Vector3 destino = transform.position;
+
         if (movingRight)
         {
-            transform.Translate(Vector2.right * speed * Time.deltaTime);
+            destino.x = maximo;
 
-            if (transform.position.x >= startPosition.x + distance)
+            transform.position = Vector3.MoveTowards(
+                transform.position,
+                destino,
+                speed * Time.deltaTime
+            );
+
+            if (transform.position.x >= maximo)
             {
                 movingRight = false;
 
@@ -35,9 +60,15 @@ public class EnemyMovement : MonoBehaviour
         }
         else
         {
-            transform.Translate(Vector2.left * speed * Time.deltaTime);
+            destino.x = minimo;
 
-            if (transform.position.x <= startPosition.x - distance)
+            transform.position = Vector3.MoveTowards(
+                transform.position,
+                destino,
+                speed * Time.deltaTime
+            );
+
+            if (transform.position.x <= minimo)
             {
                 movingRight = true;
 
