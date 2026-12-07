@@ -82,7 +82,10 @@ public class GameManager : MonoBehaviour
             return;
 
         int seconds = Mathf.CeilToInt(timeRemaining);
-        timerText.text = "TEMPO: " + seconds;
+        int minutes = seconds / 60;
+        int remainingSeconds = seconds % 60;
+
+        timerText.text = $"{minutes:00}:{remainingSeconds:00}";
     }
 
     private void TimeUp()
@@ -130,12 +133,18 @@ public class GameManager : MonoBehaviour
 
     public void ReturnToMenu()
     {
+        Debug.Log("BOTÃO MENU FOI CLICADO!");
+
         Time.timeScale = 1f;
 
         if (!string.IsNullOrEmpty(menuSceneName))
+        {
             SceneManager.LoadScene(menuSceneName);
+        }
         else
+        {
             Debug.LogError("Defina o nome da cena do menu no GameManager.");
+        }
     }
 
     public void NextLevel()
@@ -250,6 +259,6 @@ public class GameManager : MonoBehaviour
         if (panelVitoria != null)
             panelVitoria.SetActive(true);
 
-        Debug.Log("FASE 1 CONCLUÍDA!");
+        Debug.Log("FASE CONCLUÍDA!");
     }
 }

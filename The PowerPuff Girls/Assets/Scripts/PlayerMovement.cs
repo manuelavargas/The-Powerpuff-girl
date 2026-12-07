@@ -23,6 +23,13 @@ public class PlayerMovement : MonoBehaviour
     public float tempoMinimo = 3f;
     public float tempoMaximo = 6f;
 
+    [Header("Textos do Tutorial")]
+    public GameObject movementTutorialText;
+    public GameObject attackTutorialText;
+
+    private bool hasMoved = false;
+    private bool hasAttacked = false;
+
     private Rigidbody2D rb;
     private Animator animator;
     private bool isGrounded;
@@ -42,6 +49,14 @@ public class PlayerMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+
+        if (characterType == CharacterType.Bob)
+            ultimateKey = KeyCode.Space;
+        else if (characterType == CharacterType.Patrick)
+            ultimateKey = KeyCode.RightShift;
+
+        if (attackTutorialText != null)
+            attackTutorialText.SetActive(false);
 
         if (animator != null)
         {
@@ -78,6 +93,18 @@ public class PlayerMovement : MonoBehaviour
 
         if (Input.GetKey(rightKey))
             horizontal = 1f;
+
+        // Detecta o primeiro movimento de cada personagem
+        if (!hasMoved && Mathf.Abs(horizontal) > 0.1f)
+        {
+            hasMoved = true;
+
+            if (movementTutorialText != null)
+                movementTutorialText.SetActive(false);
+
+            if (!hasAttacked && attackTutorialText != null)
+                attackTutorialText.SetActive(true);
+        }
 
         bool agachando = Input.GetKey(crouchKey) && isGrounded;
         bool rastejando = agachando && Mathf.Abs(horizontal) > 0.1f;
@@ -136,6 +163,15 @@ public class PlayerMovement : MonoBehaviour
     {
         isAttacking = true;
         attackTimer = attackDuration;
+
+        // Esconde a instrução após o primeiro ataque
+        if (!hasAttacked)
+        {
+            hasAttacked = true;
+
+            if (attackTutorialText != null)
+                attackTutorialText.SetActive(false);
+        }
 
         if (animator != null)
             animator.SetTrigger("Ultimate");
