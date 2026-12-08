@@ -6,6 +6,7 @@ public class MenuPrincipal : MonoBehaviour
 {
     public void Jogar()
     {
-        SceneManager.LoadScene("Level01");
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Instructions");
     }
 }
